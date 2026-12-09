@@ -42,7 +42,7 @@ InfiniBot is a multipurpose Discord utility bot designed to scale across million
 - **Motivational Messages** - Boost server morale
 - **And more!**
 
-> **Note:** External contributions are welcome! You're free to fork, contribute, and self-host for personal use or small friend groups. However, please do not create competing public instances that would conflict with the official InfiniBot service.
+> **Note:** External contributions are welcome! You're free to fork, contribute, and self-host InfiniBot under the [AGPLv3](LICENSE). If you publicly run a modified version, please give it a different name so it isn't confused with the official InfiniBot (see [NOTICE](NOTICE)).
 
 ## 📋 Prerequisites
 
@@ -161,15 +161,14 @@ Developer documentation is available in the `./docs` folder of this repository.
 
 ## 📜 License & Usage
 
-This project is licensed under a **Custom Open Source License** based on GPL v3 - see the [LICENSE](LICENSE) file for details.
+InfiniBot is licensed under the **GNU Affero General Public License v3.0 or later** (AGPL-3.0-or-later). See [LICENSE](LICENSE) for the full text and [NOTICE](NOTICE) for the copyright notice and additional terms.
 
 **Usage Guidelines:**
-- ✅ **Personal Use** - Fork, modify, and self-host for personal use or small friend groups
-- ✅ **Contributions** - Pull requests and contributions are welcome!
-- ✅ **Open Source Derivatives** - Any modifications must also be open source
-- ✅ **Learning** - Use the code for educational purposes
-- ❌ **Public Competition** - Hosting competing public instances is prohibited
-- ❌ **Commercial Use** - Commercial use without explicit permission is prohibited
+You're welcome and encouraged to use, modify, and self-host InfiniBot for yourself, your community, or the public. Pull requests and contributions to the main repository are also welcome.
+
+If you distribute a modified version or let people interact with it over a network (like hosting a public bot), **you need to make its source code available under the AGPL**, per this repo's license. In addition, copyright notices and attribution to cypress.exe must be preserved in derivative works, and publicly run or distributed modified versions must use a name other than "InfiniBot" so as not to pose as the official bot.
+
+Since this summary is for convenience only, the [LICENSE](LICENSE) and [NOTICE](NOTICE) files should be read in their entirety before releasing or providing a copy of this software, since *they* are what's legally binding.
 
 **Contributing:**
 1. Fork the repository
@@ -184,6 +183,6 @@ This project is licensed under a **Custom Open Source License** based on GPL v3 
 
 **Made by [cypress.exe](https://github.com/cypress-exe)**
 
-⭐ Star this repository if you found it helpful!
+⭐ Star this repository if you found it helpful! :)
 
 </div>

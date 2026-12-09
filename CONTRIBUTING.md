@@ -12,9 +12,9 @@ get set up, the expected workflow, and what makes a good pull request.
 - Check existing [issues](https://github.com/cypress-exe/InfiniBot/issues)
   and [pull requests](https://github.com/cypress-exe/InfiniBot/pulls) to
   avoid duplicating work.
-- Review the [license](LICENSE) usage terms before contributing derivative
-  work. In particular, InfiniBot may not be used to run a competing public
-  bot service.
+- InfiniBot is licensed under the [AGPL-3.0-or-later](LICENSE), with the
+  additional terms in [NOTICE](NOTICE). By contributing, you agree that your
+  contributions are licensed under those same terms.
 
 ## Development setup
 

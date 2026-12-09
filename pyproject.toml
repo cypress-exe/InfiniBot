@@ -3,7 +3,8 @@ name = "infinibot"
 version = "4.2.0"
 description = "A powerful, multi-purpose Discord utility bot built for millions of servers"
 readme = "README.md"
-license = { file = "LICENSE" }
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.13"
 dependencies = [
     "APScheduler==3.11.2",
