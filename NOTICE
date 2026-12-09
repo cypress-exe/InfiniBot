@@ -1,0 +1,46 @@
+InfiniBot
+Copyright (C) 2025 cypress.exe
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published
+by the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program (see the LICENSE file).  If not, see
+<https://www.gnu.org/licenses/>.
+
+
+ADDITIONAL TERMS (GNU AGPL v3, Section 7)
+=========================================
+
+As permitted by Section 7 of the GNU Affero General Public License,
+version 3, the following additional terms apply to this program. They
+do not restrict anything else the License permits; in particular, you
+remain free to use, modify, self-host, and publicly host this program,
+commercially or otherwise, under the License.
+
+1. Attribution (Section 7(b)).
+   You must preserve the copyright notices and the author attribution
+   to cypress.exe contained in this NOTICE file and in the source code,
+   in all copies and modified versions of this program.
+
+2. Name and Branding (Sections 7(c) and 7(e)).
+   a. This License does not grant any rights to use the name "InfiniBot",
+      the InfiniBot logo, or other InfiniBot branding, except as needed
+      to describe the origin of the work (for example, "based on
+      InfiniBot") and to reproduce the notices required above.
+   b. If you publicly operate or distribute a modified version of this
+      program, you must mark it as different from the original by giving
+      it a name that is distinct from "InfiniBot", and you must not
+      present it as, or in a way likely to be confused with, the official
+      InfiniBot bot or service.
+   c. You do not need to rename the program to run it privately for your
+      own Discord servers.
+
+For questions, contact: https://github.com/cypress-exe
