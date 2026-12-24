@@ -64,7 +64,7 @@ done
 docker run --rm \
     --network none \
     --entrypoint "" \
-    -v "$(pwd)/./generated:/app/generated" \
+    -v "$(pwd)/./generated:/app/generated:z" \
     "${db_mount_args[@]}" \
     --env-file ./.env \
     infinibot \
